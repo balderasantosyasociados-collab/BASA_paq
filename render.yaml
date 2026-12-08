@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: MODELO-CURREA-
+    name: BASA_paq
     env: python
     plan: free
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt
